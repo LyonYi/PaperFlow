@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+
+# Project specific
+# 输入输出文件
+*.jsonl
+!data/*.example.jsonl
+
+# 输出目录（保留目录结构，但忽略内容）
+output/*
+!output/.gitkeep
+
+# 数据目录中的用户文件
+data/*.jsonl
+!data/*.example.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
+
